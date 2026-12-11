@@ -1,0 +1,5 @@
+interface:
+  display_name: "Kokoro TTS (local)"
+  short_description: "Read game lines and narration aloud locally with Kokoro-82M's 54 built-in voices"
+policy:
+  allow_implicit_invocation: true

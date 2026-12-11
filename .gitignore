@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+kokoro-tts-output/
+*.wav
+*.mp3
+*.ogg
